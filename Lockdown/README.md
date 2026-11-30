@@ -46,7 +46,7 @@
 
 ### 4. Inside the share, the attacker plants a web-accessible payload that will grant remote code execution. What is the filename of the malicious file they uploaded?
 
-Загрузка файла на сетевую папку отслеживается командой SMB `CREATE` / Write (код `9`):
+Загрузка файла отслеживается по операциям SMB2 Create (код 5) и Write (код 9):
 
 `ip.src == 10.0.2.4 && smb2.cmd == 9`
 
@@ -112,6 +112,8 @@
 
 ![Process Tree Analysis](IMG/Pasted%20image%2020260924174242.png)
 
+`vol -f memdump.mem windows.pstree`
+
 **Ответ:** `w3wp.exe`, `4332`
 
 ---
@@ -124,7 +126,7 @@
 
 `strings /media/sf_Kali/269-lockdown/updatenow.exe`
 
-![UPX Signature](IMG/Pasted%20image%2020260924182942.png)[cite: 4]
+![UPX Signature](IMG/Pasted%20image%2020260924182942.png)
 
 **Ответ:** `UPX`
 
