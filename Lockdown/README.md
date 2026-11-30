@@ -132,7 +132,7 @@
 
 ### 10. Threat-intel analysis shows the malware beaconing to its command-and-control host. Which fully qualified domain name (FQDN) does it contact?
 
-С файла снята упаковочная защита UPX для получения чистого бинарника]:
+С файла снята упаковочная защита UPX для получения чистого бинарника:
 
 `upx -d /media/sf_Kali/269-lockdown/updatenow.exe -o unp_updatenow.exe`
 
@@ -140,7 +140,7 @@
 
 `md5sum unp_updatenow.exe`
 
-![File MD5 Hash](IMG/Pasted%20image%2020260924184338.png)[cite: 4]
+![File MD5 Hash](IMG/Pasted%20image%2020260924184338.png)
 
 Сопоставление хеша в VirusTotal (разделы `DNS Resolutions` и `SMTP Communications`) выявило домен C2-сервера:
 
